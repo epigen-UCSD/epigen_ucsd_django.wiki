@@ -2,3 +2,4 @@
 * backup: [postgres](https://www.postgresql.org/docs/9.1/static/backup.html), [postgres2](https://www.compose.com/articles/postgresql-backups-and-everything-you-need-to-know/), [21049330@stackoverflow](https://stackoverflow.com/questions/21049330/how-to-backup-a-django-db)
 * datatable js: 
 * Security: [QA_20151016_Kevin](https://www.kevinlondon.com/2015/10/16/answers-to-django-security-questions.html)
+* Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs)
