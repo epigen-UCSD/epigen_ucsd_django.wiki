@@ -3,3 +3,4 @@
 * datatable js: 
 * Security: [QA_20151016_Kevin](https://www.kevinlondon.com/2015/10/16/answers-to-django-security-questions.html)
 * Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs)
+* performance: [django doc](https://docs.djangoproject.com/en/2.0/topics/performance/) 
