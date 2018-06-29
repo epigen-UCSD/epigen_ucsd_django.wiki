@@ -6,3 +6,4 @@
 * performance: [django doc](https://docs.djangoproject.com/en/2.0/topics/performance/) 
 * JS: [cache](https://stackoverflow.com/questions/32414/how-can-i-force-clients-to-refresh-javascript-files)
 * database transaction: 
+* storage: [save](https://docs.djangoproject.com/en/2.0/ref/files/storage/#django.core.files.storage.Storage.save)
