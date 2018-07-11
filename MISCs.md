@@ -3,7 +3,7 @@
 [clear database before reacreate](https://stackoverflow.com/questions/2056876/postgres-clear-entire-database-before-re-creating-re-populating-from-bash-scr), 
 * datatable js: 
 * Security: [QA_20151016_Kevin](https://www.kevinlondon.com/2015/10/16/answers-to-django-security-questions.html)
-* Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs), [4DN](https://github.com/4dn-dcic/fourfront/compare/v45.0...0c9f89c8a702cdac6d2f74f97d88ec0ed956eb12)
+* Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs), [4DN](https://github.com/4dn-dcic/fourfront/compare/v45.0...0c9f89c8a702cdac6d2f74f97d88ec0ed956eb12), [4DN demo](https://data.4dnucleome.org/) 
 * performance: [django doc](https://docs.djangoproject.com/en/2.0/topics/performance/) 
 * JS: [cache](https://stackoverflow.com/questions/32414/how-can-i-force-clients-to-refresh-javascript-files)
 * database transaction: 
