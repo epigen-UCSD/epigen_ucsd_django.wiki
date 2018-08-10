@@ -6,5 +6,5 @@
 * Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs), [4DN](https://github.com/4dn-dcic/fourfront/compare/v45.0...0c9f89c8a702cdac6d2f74f97d88ec0ed956eb12), [4DN demo](https://data.4dnucleome.org/), [MEAN vs. MERN](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack), [GRAND](https://grandstack.io/), [neo4j based](https://www.infoq.com/articles/full-stack-web-development-using-neo4j)
 * performance: [django doc](https://docs.djangoproject.com/en/2.0/topics/performance/) 
 * JS: [cache](https://stackoverflow.com/questions/32414/how-can-i-force-clients-to-refresh-javascript-files)
-* database: transaction, [RDF](https://www.w3.org/TR/rdf11-primer/), `JSON-LD`is RDF writer. 
+* database: transaction, [RDF](https://www.w3.org/TR/rdf11-primer/), `JSON-LD`is a RDF writer. 
 * storage: [save](https://docs.djangoproject.com/en/2.0/ref/files/storage/#django.core.files.storage.Storage.save)
