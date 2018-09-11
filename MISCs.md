@@ -8,3 +8,4 @@
 * JS: [cache](https://stackoverflow.com/questions/32414/how-can-i-force-clients-to-refresh-javascript-files)
 * database: transaction, [RDF](https://www.w3.org/TR/rdf11-primer/), `JSON-LD`is a RDF writer. 
 * storage: [save](https://docs.djangoproject.com/en/2.0/ref/files/storage/#django.core.files.storage.Storage.save)
+* Encode: [SnoVault paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175310), [Schema]( https://academic.oup.com/database/article/doi/10.1093/database/baw001/2630135)
