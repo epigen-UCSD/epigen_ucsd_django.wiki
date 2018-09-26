@@ -1,7 +1,7 @@
 * popup: [w3school](https://www.w3schools.com/howto/howto_js_popup.asp), [modal](https://getbootstrap.com/docs/4.0/components/modal/) `[cancel][save]`
 * backup: [postgres](https://www.postgresql.org/docs/9.1/static/backup.html), [postgres2](https://www.compose.com/articles/postgresql-backups-and-everything-you-need-to-know/), [21049330@stackoverflow](https://stackoverflow.com/questions/21049330/how-to-backup-a-django-db),
 [clear database before reacreate](https://stackoverflow.com/questions/2056876/postgres-clear-entire-database-before-re-creating-re-populating-from-bash-scr), 
-* datatable: 
+* datatable: [quickDB](https://www.quickdatabasediagrams.com/),[quora@view](https://www.quora.com/Is-there-any-free-DB-schema-design-tool-similar-to-QuickDBD),[dbdiagram](https://dbdiagram.io/)
 * Security: [QA_20151016_Kevin](https://www.kevinlondon.com/2015/10/16/answers-to-django-security-questions.html)
 * Other stack [Node](https://www.djamware.com/post-sub-category/58a9196f80aca748640ce352/nodejs), [4DN](https://github.com/4dn-dcic/fourfront/compare/v45.0...0c9f89c8a702cdac6d2f74f97d88ec0ed956eb12), [4DN demo](https://data.4dnucleome.org/), [MEAN vs. MERN](https://www.mongodb.com/blog/post/the-modern-application-stack-part-1-introducing-the-mean-stack), [GRAND](https://grandstack.io/), [neo4j based](https://www.infoq.com/articles/full-stack-web-development-using-neo4j)
 * performance: [django doc](https://docs.djangoproject.com/en/2.0/topics/performance/) 
