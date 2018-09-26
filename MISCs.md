@@ -12,3 +12,4 @@
 * Django: [package](http://python-packaging.readthedocs.io/en/latest/everything.html),[reusable-app](https://docs.djangoproject.com/en/2.1/intro/reusable-apps/)
 * Git: [flow]( https://guides.github.com/introduction/flow/)
 * Appearance ref: [cooladmin](https://github.com/ColorlibHQ/CoolAdmin/blob/master/index.html) - infobox,valuebox and etc. 
+* work with large db: [django_sql](http://www.ilian.io/django-and-working-large-database-tables/)
