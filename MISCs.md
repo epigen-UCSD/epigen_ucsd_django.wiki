@@ -10,6 +10,7 @@
 * storage: [save](https://docs.djangoproject.com/en/2.0/ref/files/storage/#django.core.files.storage.Storage.save)
 * Encode: [SnoVault paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175310), [Schema]( https://academic.oup.com/database/article/doi/10.1093/database/baw001/2630135)
 * Django: [package](http://python-packaging.readthedocs.io/en/latest/everything.html),[reusable-app](https://docs.djangoproject.com/en/2.1/intro/reusable-apps/)
+   * iteractive plot: [boken@django](https://stackoverflow.com/questions/29508958/how-to-embed-standalone-bokeh-graphs-into-django-templates/29524050#29524050) 
 * Git: [flow]( https://guides.github.com/introduction/flow/)
 * Appearance ref: [cooladmin](https://github.com/ColorlibHQ/CoolAdmin/blob/master/index.html) - infobox,valuebox and etc. 
 * work with large db: [django_sql](http://www.ilian.io/django-and-working-large-database-tables/)
