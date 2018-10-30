@@ -13,4 +13,4 @@
    * iteractive plot: [boken@django](https://stackoverflow.com/questions/29508958/how-to-embed-standalone-bokeh-graphs-into-django-templates/29524050#29524050) 
 * Git: [flow]( https://guides.github.com/introduction/flow/)
 * Appearance ref: [cooladmin](https://github.com/ColorlibHQ/CoolAdmin/blob/master/index.html) - infobox,valuebox and etc. 
-* work with large db: [django_sql](http://www.ilian.io/django-and-working-large-database-tables/)
+* work with large db: [django_sql](http://www.ilian.io/django-and-working-large-database-tables/), [elasticsearch + postgres](https://medium.appbase.io/cli-for-indexing-data-from-postgres-to-elasticsearch-6eebc5cc0f0f)
