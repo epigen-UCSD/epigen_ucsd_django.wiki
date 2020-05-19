@@ -10,5 +10,5 @@
 * ATAC bash: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/run10xOnly.sh
 * RNA bash: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runCellRanger.sh
 
-* update singlecell object in database: updateSingleCellStatus.py
+*  updateSingleCellStatus.py: update singlecell object in database
 Usage: `python updateSingleCellStatus.py -seqid SEQID -status STATUS` where SEQID is the seq_id of a SeqInfo. A single cell object model must exist for this SeqInfo. STATUS is string of the status to update the database to e.g. "InQueue"
