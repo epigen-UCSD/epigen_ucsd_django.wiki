@@ -3,7 +3,7 @@
 The procedure is the same as other nextSeq runs, but:
 - Enter `runInfo`: `S2` 
 - it is calling `./utility/runDemuxSnATAC.sh` which passes `run_dir` and `flowcell_id` to `runDemuxSnATAC.pbs`@tscc. 
-- The `i7index` and `i5index` in this context will be the plate number. Each plate contains 96 barcodes.  
+- The `i7index` and `i5index` in this context will be the plate number. Each plate contains 96 barcodes as a unit. So if enter `i7index`: 1, it means barcodes from `1-96`; if enter `i5index`:`1,2,3,4,5,6,7,8`, it means barcodes from `1-768`;
 
 ```
 Sequencing_ID i7index i5index lane(separated by Space or Tab)
