@@ -1,0 +1,16 @@
+### For combinatory barcoding libraries
+#### For nextseq runs:
+The procedure is the same as other nextSeq runs, but:
+- Enter `runInfo`: `S2` 
+- it is calling `./utility/runDemuxSnATAC.sh` which passes `run_dir` and `flowcell_id` to `runDemuxSnATAC.pbs`@tscc. 
+- The `i7index` and `i5index` in this context will be the plate number. Each plate contains 96 barcodes.  
+
+```
+Sequencing_ID i7index i5index lane(separated by Space or Tab)
+MM_419 1 1,2,3,4,5,6,7,8
+MM_420 2 1,2,3,4,5,6,7,8
+**Not found in metadata app: MM_419,MM_420. Please add them in metadata app first.**
+```
+
+
+Example seqRun in LIMS: http://epigenomics.sdsc.edu:8000/nextseq/236/ (search S2) 
