@@ -1,4 +1,5 @@
-Example: 
+Example:
+ 
 0. if it is a new species, add into `choice_for_species` in the `masterseq/model.py`
 1. insert `genome` in db psql: `insert into masterseq_app_genomeinfo (id,genome_name,species) values (7,'AgamP4','mosquito');`
 2. In `view.py` add the new options 
