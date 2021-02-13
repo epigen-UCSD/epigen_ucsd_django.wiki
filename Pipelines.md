@@ -20,11 +20,13 @@
 * /projects/ps-epigen/nextSeq/200918_NB501692_0039_AHFHYHAFX2/Data/Fastqs/extraPars.txt
 * Or leave it blank
 
-### 3. Run demultiplexing script
-* Bulk (BK): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runBcl2fastq.sh
+### 3. Run demultiplexing script (including updating corresponding fields in nextseq_app_runinfo table)
+* Bulk (BK) and bulk_10xATAC (BT): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runBcl2fastq.sh
+
 ```
 runBcl2fastq.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
+> In this script, it first uses the [convertTASampleSheet.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet.py) to change SampleSheet.csv to SampleSheet_expand.csv, the content will be different only when 
 * 10xRNA(TR): https://github.com/epigen-UCSD/epigen_ucsd_django/tree/master/utility/runDemux10xRNA.sh
 ```
 runDemux10xRNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
