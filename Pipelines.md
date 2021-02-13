@@ -38,3 +38,15 @@ runDemux10xATAC.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user
 runDemux10xATAC_RNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
 ## Run setQC
+### 1. preparing for the setStatusFile file (.Set_xxx.txt)
+
+/projects/ps-epigen/outputs/setQCs/.Set_875.txt
+### 2. Run setQC script
+* ATAC-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC.sh
+```
+runSetQC.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set_name)
+```
+* ChIP-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC_chipseq.sh
+```
+runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set_name
+```
