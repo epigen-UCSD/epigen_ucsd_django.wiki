@@ -35,6 +35,9 @@ runBcl2fastq.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.em
 ```
 runDemux10xRNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
+
+> 1. runDemux10xRNA.pbs (/projects/ps-epigen/software/bin/runDemux10xRNA.pbs): including updateRunStatus, mkfastq command and updateReadsNumberPerRun
+
 * 10xATAC (TA): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runDemux10xATAC.sh
 ```
 runDemux10xATAC.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
