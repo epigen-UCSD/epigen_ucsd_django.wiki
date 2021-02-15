@@ -28,7 +28,7 @@ runBcl2fastq.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.em
 ```
 > 1. [convertTASampleSheet.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet.py) to change SampleSheet.csv to SampleSheet_expand.csv, the content will be different only when it contains the index from [chromium-shared-sample-indexes-plate](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/data/nextseq_app/barcodes/chromium-shared-sample-indexes-plate.csv), e.g. /projects/ps-epigen/nextSeq/190404_NB501692_0122_AHK3FHAFXY/Data/Fastqs/SampleSheet_expand.csv
 
-> 2. runBcl2fastq.pbs (/projects/ps-epigen/software/bin/runBcl2fastq.pbs): including updateRunStatus, bcl2fastq command and updateReadsNumberPerRun
+> 2. runBcl2fastq.pbs (/projects/ps-epigen/software/bin/runBcl2fastq.pbs): including updateRunStatus, bcl2fastq command，copy fastq to final folder (/home/zhc268/data/seqdata) and updateReadsNumberPerRun
 
 
 * 10xRNA(TR): https://github.com/epigen-UCSD/epigen_ucsd_django/tree/master/utility/runDemux10xRNA.sh
@@ -36,12 +36,13 @@ runBcl2fastq.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.em
 runDemux10xRNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
 
-> 1. runDemux10xRNA.pbs (/projects/ps-epigen/software/bin/runDemux10xRNA.pbs): including updateRunStatus, mkfastq command and updateReadsNumberPerRun
+> 1. runDemux10xRNA.pbs (/projects/ps-epigen/software/bin/runDemux10xRNA.pbs): including updateRunStatus, mkfastq command (read extraPars.txt) and updateReadsNumberPerRun
 
 * 10xATAC (TA): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runDemux10xATAC.sh
 ```
 runDemux10xATAC.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
+> 1. runDemux10xATAC.pbs(/projects/ps-epigen/software/bin/runDemux10xATAC.pbs):
 * 10x_mix_RNA_ATAC (TM): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runDemux10xATAC_RNA.sh
 ```
 runDemux10xATAC_RNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
