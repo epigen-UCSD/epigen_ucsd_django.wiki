@@ -26,7 +26,7 @@
 ```
 runBcl2fastq.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
 ```
-> 1. [convertTASampleSheet.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet.py) to change SampleSheet.csv to SampleSheet_expand.csv, the content will be different only when it contains the index from [chromium-shared-sample-indexes-plate] (https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/data/nextseq_app/barcodes/chromium-shared-sample-indexes-plate.csv)
+> 1. [convertTASampleSheet.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet.py) to change SampleSheet.csv to SampleSheet_expand.csv, the content will be different only when it contains the index from [chromium-shared-sample-indexes-plate](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/data/nextseq_app/barcodes/chromium-shared-sample-indexes-plate.csv)
 
 > 2. runBcl2fastq.pbs (/projects/ps-epigen/software/bin/runBcl2fastq.pbs): including updateRunStatus, bcl2fastq command and updateReadsNumberPerRun
 
