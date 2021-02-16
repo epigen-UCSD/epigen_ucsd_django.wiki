@@ -55,13 +55,33 @@ runDemux10xATAC_RNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.
 ## Run setQC
 ### 1. preparing for the setStatusFile file (.Set_xxx.txt)
 
-/projects/ps-epigen/outputs/setQCs/.Set_875.txt
+* ATAC-seq: e.g./projects/ps-epigen/outputs/setQCs/.Set_875.txt
+
+> 1. 'Processed Or Not' means whether it has been run by the pipeline before, decided by .finished.txt file in libdir. e.g./projects/ps-epigen/outputs/libQCs/ZC_87/.finished.txt
+
+> 2. '10xProcessed' is 'Yes' only when the experiment is '10xATAC' and it has been 10xProcessed (decided by web_summary.html in TENX_DIR, like /projects/ps-epigen/outputs/10xATAC/MM_492/outs/web_summary.html ) /projects/ps-epigen/outputs/setQCs/.Set_608_samplesheet.tsv
+
+> 3. If it contains 10xATAC unprocessed libs, there should be a samplesheet file listing their names and genome info, e.g. /projects/ps-epigen/outputs/setQCs/.Set_608_samplesheet.tsv
+
+* ChIP-seq: e.g
+
+
 ### 2. Run setQC script
 * ATAC-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC.sh
 ```
 runSetQC.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set_name)
 ```
+
+> 1. Run 10xPipeline (/projects/ps-epigen/software/bin/run10xPipeline.pbs, including 'cellranger-atac count' command and transfer data from workdir /oasis/tscc/scratch/$(whoami)/outputs_TA/ to final folder ~/data/outputs/10xATAC/) for those unprocessed 10xATAC libs which is listed in the samplesheet file mentioned above
+
+> 2. Run runBulkATAC_fastq pipeline (/projects/ps-epigen/software/atac_dnase_pipelines/utils/runBulkATAC_fastq.pbs, including merging fastq files for multiple repeats like '_1_2',run /projects/ps-epigen/software/atac_dnase_pipelines/atac.bds, transfer outputs and add .finished.txt tag). The transferring script is in /projects/ps-epigen/software/bin/results_transfer.sh, from /oasis/tscc/scratch/$(whoami)/outputs/${sample} to /projects/ps-epigen/outputs/
+
+> 3. Run runSetQC.pbs (/projects/ps-epigen/software/bin/runSetQC.pbs), including updateLibrariesSetQC(update status), setQC_wrapper.sh (~/software/setQC/setQC_wrapper.sh)
+
+
 * ChIP-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC_chipseq.sh
 ```
 runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set_name
 ```
+
+## Single Cell App
