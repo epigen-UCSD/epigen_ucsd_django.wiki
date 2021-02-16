@@ -63,8 +63,11 @@ runDemux10xATAC_RNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.
 
 > 3. If it contains 10xATAC unprocessed libs, there should be a samplesheet file listing their names and genome info, e.g. /projects/ps-epigen/outputs/setQCs/.Set_608_samplesheet.tsv
 
-* ChIP-seq: e.g
+* ChIP-seq: e.g./projects/ps-epigen/outputs/setQCs/.Set_645.txt (contain 'true' in column 'is input') and /projects/ps-epigen/outputs/setQCs/.Set_733.txt (all is 'false' in column 'is input')
 
+> 1. Column 'Processed Or Not' means whether it has been run by the pipeline before (either ATAC or ChIP pipeline), decided by .finished.txt file in libdir.
+
+> 2. Whether there is 'true' defined in column 'is input' determines which pipeline to run (see run setQC script below)
 
 ### 2. Run setQC script
 * ATAC-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC.sh
@@ -83,5 +86,9 @@ runSetQC.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set
 ```
 runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set_name
 ```
+> 1. If 'true' is appeared in column 'is input', it will go through runBulkATAC_fastq.pbs pipeline (with 'snap-chip' on), otherwise runBulkCHIP_fastq.pbs (/projects/ps-epigen/software/bin/runBulkCHIP_fastq.pbs, not sure whether it runs smoothly now)
+
+> 2. If it went through runBulkATAC_fastq.pbs pipeline, the report html would be ended with 'setQC_report_atac_chip.html', e.g. http://epigenomics.sdsc.edu:8088/Set_733/157737/setQC_report_atac_chip.html, otherwise 'setQC_report_chip.html ', e.g. http://epigenomics.sdsc.edu:8088/Set_645/7f4342/setQC_report_chip.html 
+
 
 ## Single Cell App
