@@ -12,8 +12,8 @@
     /projects/ps-epigen/nextSeq/200928_NB501692_0043_AHFGWCAFX2/Data/Fastqs/SampleSheet_I1.csv
 * snATAC_v2 (S2):
 
-    1. /projects/ps-epigen/nextSeq/201116_NB501692_0062_AH32MNBGXH/Data/Fastqs/SampleSheet_I1.csv
-    2. /projects/ps-epigen/nextSeq/201116_NB501692_0062_AH32MNBGXH/Data/Fastqs/SampleSheet_I2.csv
+    1. /projects/ps-epigen/nextSeq/201116_NB501692_0062_AH32MNBGXH/Data/Fastqs/SampleSheet_I1.csv (-p7_plates)
+    2. /projects/ps-epigen/nextSeq/201116_NB501692_0062_AH32MNBGXH/Data/Fastqs/SampleSheet_I2.csv (-i5_plates)
 
 ### 2. Preparing for the extra parameter file for 10xRNA (TR), 10xATAC (TA), 10x_mix_RNA_ATAC (TM):
 
@@ -51,6 +51,11 @@ runDemux10xATAC_RNA.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.
 > 1. [convertTASampleSheet.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet_TT.py) and [convertTASampleSheet_TT.py](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/convertTASampleSheet_TT.py) to change SampleSheet.csv to SampleSheet_rna_expand.csv and SampleSheet_rna_expand_TT, the index sequence is in  [chromium-shared-sample-indexes-plate](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/data/nextseq_app/barcodes/chromium-shared-sample-indexes-plate.csv) and [Dual_Index_Kit_TT_Set_A](https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/data/nextseq_app/barcodes/Dual_Index_Kit_TT_Set_A.csv)
 > 2. runDemux10xATAC_RNA.pbs (/projects/ps-epigen/software/bin/runDemux10xATAC_RNA.pbs): including updateRunStatus, split rna and atac libraries("SI-GA" for single-index RNA,"SI-TT" for dual-index RNA, "SI-NA" for atac), mkfastq command(read extraPars.txt),bcl2fastq (for rna, no extraPars)command, symlink fastq to final folder (~/data/seqdata/), updateReadsNumberPerRun and updateRunReads
 
+* snATAC_v2 (S2): https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runDemuxSnATAC.sh
+```
+runDemuxSnATAC.sh runinfo.Flowcell_ID /projects/ps-epigen/nextSeq/ request.user.email
+```
+> 1. runDemuxSnATAC.pbs (/projects/ps-epigen/software/bin/runDemuxSnATAC.pbs): including updateRunStatus, bcl2fastq (/projects/ps-epigen/software/bcl2fastq/bin/bcl2fastq) to generate fastq without samplesheet, ATACdemultiplex (/projects/ps-epigen/software/bin/ATACdemultiplex) command, symlink fastq to final folder (/projects/ps-epigen/seqdata/), updateReadsNumberPerRun and updateRunReads
 
 ## Run setQC
 ### 1. preparing for the setStatusFile file (.Set_xxx.txt)
