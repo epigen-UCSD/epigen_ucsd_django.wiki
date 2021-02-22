@@ -105,3 +105,9 @@ runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", set
 
     /projects/ps-epigen/outputs/scRNA/JB_298_1_2/.JB_298_1_2.tsv
 
+### 2. Run 10X script
+* 10xATAC: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/run10xOnly.sh
+
+```
+run10xOnly.sh seq /projects/ps-epigen/outputs/10xATAC/ email
+```
