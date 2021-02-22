@@ -111,3 +111,27 @@ runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", set
 ```
 run10xOnly.sh seq /projects/ps-epigen/outputs/10xATAC/ email
 ```
+> 1.run10xPipeline.pbs (/projects/ps-epigen/software/bin/run10xPipeline.pbs), including updateSingleCellStatus (from InQueue to InProcess), cellranger-atac count command, tranfer outputs to final folder (~/data/outputs/10xATAC/) and updateSingleCellStatus
+
+* other: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runCellRanger.sh
+
+```
+runCellRanger.sh seq refgenome.path /projects/ps-epigen/outputs/scRNA/ email
+```
+> 1.run10xCellRanger.pbs (/projects/ps-epigen/software/bin/run10xCellRanger.pbs), including updateSingleCellStatus (from InQueue to InProcess), cellranger count command, transfer outputs to fina foler (~/data/outputs/scRNA/) and updateSingleCellStatus (to Yes)
+
+## Single Cell App submit_cooladmin
+### Run 10X script
+* coolAdmin.sh: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/coolAdmin.sh
+
+```
+coolAdmin.sh {email} {seqString} {exp_type} {paramString}
+```
+
+> 1. {paramString}: SNAP_PARAM_DICT[key]
+> 2. 10xATAC: /projects/ps-epigen/software/snATACCoolAdmin_LIMS/10x_model.bash, including clustering_pipeline command (/home/opoirion/code/snATAC/snATAC_pipeline/clustering_pipeline.py) and updateCooladminStatus
+> 3. others: /projects/ps-epigen/software/snATACCoolAdmin_LIMS/from_fastq_process.bash inclusing fastq_pipeline command (~/code/snATAC/snATAC_pipeline/fastq_pipeline.py) and updateCooladminStatus
+
+
+
+
