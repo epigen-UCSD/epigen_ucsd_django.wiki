@@ -96,4 +96,12 @@ runSetQC_chipseq.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", set
 > 2. If it went through runBulkATAC_fastq.pbs pipeline, the report html would be ended with 'setQC_report_atac_chip.html', e.g. http://epigenomics.sdsc.edu:8088/Set_733/157737/setQC_report_atac_chip.html, otherwise 'setQC_report_chip.html ', e.g. http://epigenomics.sdsc.edu:8088/Set_645/7f4342/setQC_report_chip.html 
 
 
-## Single Cell App
+## Single Cell App submit_tenX
+### 1. Preparing for the SampleSheet.csv file
+* 10ATAC:
+
+    /projects/ps-epigen/outputs/10xATAC/JB_389/.JB_389.tsv
+* others:
+
+    /projects/ps-epigen/outputs/scRNA/JB_298_1_2/.JB_298_1_2.tsv
+
