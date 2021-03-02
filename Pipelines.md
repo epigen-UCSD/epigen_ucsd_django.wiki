@@ -86,6 +86,14 @@ runSetQC.sh setinfo.set_id request.user.email re.sub(r"[\)\(]", ".", setinfo.set
 
 > 3. Run runSetQC.pbs (/projects/ps-epigen/software/bin/runSetQC.pbs), including updateLibrariesSetQC(update status), setQC_wrapper.sh (~/software/setQC/setQC_wrapper.sh)
 
+> 4. setQC_wrapper.sh: -n: set_id, -t:experiment type, default is atac, -c: if SNAP, default is false
+```
+    setQC_wrapper.sh -n Set_96
+    setQC_wrapper.sh -n Set_113 -t atac_chip -c true
+    setQC_wrapper.sh -n Set_113 -t chip -c true
+```
+    
+
 
 * ChIP-seq: https://github.com/epigen-UCSD/epigen_ucsd_django/blob/master/utility/runSetQC_chipseq.sh
 ```
