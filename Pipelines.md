@@ -1,3 +1,9 @@
+## Note
+
+* /projects/ps-epigen/software/bin is linked to repo: https://github.com/epigen-UCSD/utility_epigen
+* /projects/ps-epigen/software/atac_dnase_pipelines is linked to repo: https://github.com/epigen-UCSD/atac_seq_pipeline
+* /projects/ps-epigen/software/setQC is linked to repo: https://github.com/epigen-UCSD/setQC
+
 ## Demultiplexing
 ### 1. Preparing for the SampleSheet.csv file
 * Bulk (BK):
