@@ -10,3 +10,9 @@
 
 ## Add new species to LIMS:
 
+* Instruction to install a new specie: https://github.com/epigen-UCSD/epigen_ucsd_django/wiki/Add-a-new-species-or-a-new-genome
+* Apart from the above instruction written by Frank, a few things should be taken care of:
+
+
+## LIMS is down:
+* Instruction to reboot the LIMS: https://github.com/epigen-UCSD/epigen_ucsd_django/wiki/Deploy-instruction
