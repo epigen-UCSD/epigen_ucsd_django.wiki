@@ -36,6 +36,10 @@ ssh: Could not resolve hostname epigenomics.sdsc.edu: Name or service not known
 RM_CHR_ := "zcat $tag | grep -Ei '(chr[0-9xylrwz]+[[:space:]])|(chrm[t]*[[:space:]])' | gzip -nc > $prefix.rm_chr.tmp.gz; [[ $(zcat $prefix.rm_chr.tmp.gz|wc -l) -gt 0 ]] && mv $prefix.rm_chr.tmp.gz $tag"
 
 ```
- 
+## Add a new center user to LIMS:
+
+> 1. Go to admin interface http://epigenomics.sdsc.edu:8000/admin/ and log in (only when the user's staff status is active)
+> 2. Add the user
+> 3. Go to the detail page of this user and change the permission (whether activate the user's staff status and superuser status) and the group (wet-lab or bioinformatics or manager)
 
 
