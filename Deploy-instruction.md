@@ -5,3 +5,10 @@
 4. Run postgres in one screen window: first switch to postgres account `su postgres` (password:) and then `postgres -D /usr/local/pgsql/data >pg_logfile 2>&1  &` and run `psql -d django_data` to log into the DB. 
 5. Run Django in another screen window: `source activate django` and then `python3 manage.py runserver 0.0.0.0:8000`
 
+## Commands (Bin)
+1. `sudo runuser postgres`
+  * `cd`
+  * `nohup postgres -D /usr/local/pgsql/data > pg_logfile 2>&1 &`> 
+  * `exit`
+2. `source activate django`
+3. `nohup python3 manage.py runserver 0.0.0.0:8000 >& runserver.log &`
