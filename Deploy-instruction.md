@@ -8,7 +8,7 @@
 ## Commands (Bin)
 1. `sudo runuser postgres`
   * `cd`
-  * `nohup postgres -D /usr/local/pgsql/data > pg_logfile 2>&1 &`> 
+  * `nohup postgres -D /usr/local/pgsql/data > pg_logfile 2>&1 &`
   * `exit`
 2. `source activate django`
 3. `nohup python3 manage.py runserver 0.0.0.0:8000 >& runserver.log &`
