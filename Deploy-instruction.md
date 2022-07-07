@@ -11,4 +11,5 @@
   * `nohup postgres -D /usr/local/pgsql/data > pg_logfile 2>&1 &`
   * `exit`
 2. `source activate django`
-3. `nohup python3 manage.py runserver 0.0.0.0:8000 >& runserver.log &`
+3. `cd ~/epigen_ucsd_django`
+4. `nohup python3 manage.py runserver 0.0.0.0:8000 >& runserver.log &`
